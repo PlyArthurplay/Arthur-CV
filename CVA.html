@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CVA.css">
+</head>
+
+<body id="body">
+    <nav class="nav_bar" id="scroll_bar">
+        <center><p class="nav_bar_title"> Navigation </p></center>
+        <a href="#profile"> Profile </a>
+        <a href="#parcour"> Experience professionnel </a>
+        <a href="#skills" > Mes compétences </a>
+        <a href="#contact"> Me contacter </a>
+        <p class="credit"> Réalisé par © abrion-p 2026</p>
+    </nav>
+    <div class="first_part">
+    <p class="first_part_text"> CV Arthur Brion Pirson </p>  
+    </div>    
+    <div class="middle_part"></div>
+
+    <div class="actual_cv">
+        <div class="profile" id="profile" > 
+            <table>
+                <center><ul class="profile_table" style="background-color: rgb(206, 205, 205);" >
+                    <img class="profile_picture" src="Photo_de_profile.JPEG">
+                        <li style="list-style-type: none;" >
+                            <h1 class="profile_title" > Arthur Brion Pirson</h1>
+                            <p class="profle_text">
+                            Bonjour, je m'appel Arthur et j'ai 13 ans. Je suis un élève dans le college Sainte marie a Barbezieux-Saint Hilaire.
+                            </p>
+                        </li>   
+                </ul></center>
+            </table>
+
+        </div>
+        <div class="parcour" id="parcour" > 
+            <table>
+                <center><ul class="parcour_table" style="background-color: rgb(206, 205, 205);" >
+                        <li style="list-style-type: none;" >
+                            <h1 class="parcour_title" > Experience professionnel</h1>
+                            <p class="parcour_text">
+                            J'ai pour projet de devenir pilote de ligne si possible sur l'A380. j'ai effectué des stages dans un aéroclub et je suis acuellement en recherche d'un stage chez Airbus ou AirFrance J'ai été motivé a effectula piscine discovery par ma passion pour l'informatique et mon desir d'apprendre
+                            </p>
+                        </li>   
+                </ul></center>
+            </table>
+        </div>
+        <div class="skills" id="skills" > 
+            <table>
+                <center><ul class="skills_table" style="background-color: rgb(206, 205, 205);" >
+                        <h1 class="skills_title" > Voici mes compétences :</h1>
+                            <li style="list-style-type: none;" >
+                                <p class="skills_text">
+                                Navigation a la voile
+                                </p>
+                                <p class="skills_text">
+                                Vol a voile fixe motorisé en simulateur
+                                </p>
+                                <p class="skills_text">
+                                Maitrise relative du HTML
+                                </p>
+                                <p class="skills_text">
+                                Maitrise relative du CSS
+                                </p>
+                                <p class="skills_text">
+                                Maitrise relative du JS
+                                </p>
+                                <p class="skills_text">
+                                Utilisation basique d'un appareil photo professionnel
+                                </p>
+                            </li>   
+                            </li>   
+                </ul></center>
+            </table>
+        </div>
+        <div class="contact" id="contact" > 
+            <table>
+                <center><ul class="contact_table" style="background-color: rgb(206, 205, 205);" >
+                            <li style="list-style-type: none;" >
+                                <h1 class="contact_title" > Me contacter</h1>
+                                <p class="contact_text">
+                                    Vous pouvez me contacter des manières suiventes :
+                                </p>
+                                <a class="discod_link" href="https://discordapp.com/users/1139489432878198794">
+                                <img class="discord_img" src="Internet.png">
+                                </a>
+                                <a class="whatsapp_link" href="https://wa.me/qr/QCV44ZM2OORAB1" style="margin-left: 20px;" style="margin-right: 20px;">
+                                <img class="discord_img" src="phone.png">
+                                </a>
+                                <a class="mail_link" href="mailto:arthurbrionpirson@icloud.com" style="margin-left: 20px;" style="margin-right: 20px;">
+                                <img class="discord_img" src="mail.png">
+                                </a>
+                            </li>
+                        
+                        </ul></center>
+            </table>
+        </div>
+    </div>
+<script>
+    const menu = document.getElementById("scroll_bar")
+    const accueil = document.getElementById("body")
+    window.addEventListener("scroll", function() {
+        if (window.scrollY > 150) {
+            menu.classList.add("visible")
+        }
+        else {
+            menu.classList.remove("visible")
+            }
+            });
+</script>
+
+</body>
+</html>
